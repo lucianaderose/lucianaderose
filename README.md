@@ -1,16 +1,13 @@
-## Hi there 👋
+# Luciana De Rose
+Desenvolvedora Front-end | UI Engineering · Rio de Janeiro
 
-<!--
-**lucianaderose/lucianaderose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Stack
+JavaScript · React · Python · Flask · HTML/CSS · Docker · Git
 
-Here are some ideas to get you started:
+## Projetos
+👉 [portfolio-dev](https://github.com/lucianaderose/portfolio-dev)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Links
+- [CV](https://github.com/lucianaderose/cv)
+- [Behance](https://www.behance.net/rosesdesign)
+- [LinkedIn](https://www.linkedin.com/in/luciana-de-rose-39a20471/)
