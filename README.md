@@ -1,4 +1,4 @@
-# Luciana De Rose-teste no ldr
+# Luciana De Rose
 Desenvolvedora Front-end | UI Engineering · Rio de Janeiro
 
 ## Stack
