@@ -7,7 +7,9 @@ JavaScript · React · Python · Flask · HTML/CSS · Docker · Git
 ## Projetos
 👉 [portfolio-dev](https://github.com/lucianaderose/portfolio-dev)
 
-## Links
-- [CV](https://github.com/lucianaderose/cv)
-- [Behance](https://www.behance.net/rosesdesign)
-- [LinkedIn](https://www.linkedin.com/in/luciana-de-rose-39a20471/)
+## Contact
+**Local**   Rio de Janeiro, RJ – Brasil  
+**E-mail**   lucianaderosestudio@gmail.com  
+**GitHub**  [https://github.com/lucianaderose](https://github.com/lucianaderose)  
+**Portfólio de design gráfico**  [https://www.behance.net/rosesdesign](https://www.behance.net/rosesdesign)  
+**CV Completo e CV Dev**   https://github.com/lucianaderose/curriculo  
